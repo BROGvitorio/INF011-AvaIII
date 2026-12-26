@@ -4,7 +4,7 @@ import br.edu.ifba.inf011.model.Storage;
 import br.edu.ifba.inf011.model.TipoCPU;
 import br.edu.ifba.inf011.model.TipoMemoria;
 import br.edu.ifba.inf011.model.TipoStorage;
-import br.edu.ifba.inf011.model.VirtualComputer;
+import br.edu.ifba.inf011.model.state.VirtualComputer;
 import br.edu.ifba.inf011.model.VirtualComputerWarehouse;
 import br.edu.ifba.inf011.model.VirtualMachine;
 
